@@ -3,7 +3,7 @@ from database.connection import metadata
 
 users = sa.Table('users',
                  metadata,
-                 sa.Column('id', sa.Integer, autoincrement=True, primary_key=True, unique=True, nullable=False),
+                 sa.Column('id', sa.Integer, autoincrement=True, nullable=False),
                  sa.Column('discord_id', sa.BigInteger, unique=True, nullable=False),
                  sa.Column('username', sa.String, nullable=False),
                  sa.Column('avatar', sa.String, nullable=False,),
